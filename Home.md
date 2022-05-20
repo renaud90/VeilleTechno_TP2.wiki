@@ -9,4 +9,4 @@ Contributeurs :
 [Description de flux de conversation](https://github.com/renaud90/VeilleTechno_TP2/wiki/Description-du-flux-de-conversation)
 
 ## Informations sur les entités désignées du bot
-[Description des entitiés](https://github.com/renaud90/VeilleTechno_TP2/wiki/Description-des-entites)
+[Description des entitiés](https://github.com/renaud90/VeilleTechno_TP2/wiki/Description-des-entit%C3%A9s)
