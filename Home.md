@@ -6,7 +6,7 @@ Contributeurs :
 - Pier-Olivier St-Pierre-Chouinard [polivierstpch](https://github.com/polivierstpch)
 
 ## Informations sur ce qui est attendu du bot
-[Description de flux de conversation]()
+[Description de flux de conversation](https://github.com/renaud90/VeilleTechno_TP2/wiki/Description-du-flux-de-conversation)
 
 ## Informations sur les entités désignées du bot
-[Description des entitiés]()
+[Description des entitiés](https://github.com/renaud90/VeilleTechno_TP2/wiki/Description-des-entites)
